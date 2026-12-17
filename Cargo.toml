@@ -10,7 +10,6 @@ edition = "2018"
 [dependencies]
 anyhow = "1.0.105"
 goblin = "0.10.7"
-lazy_static = "1.5.1"
 libc = "0.2.191"
 log = "0.4.35"
 memmap2 = "0.9.12"
